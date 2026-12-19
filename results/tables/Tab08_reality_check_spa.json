@@ -1,0 +1,62 @@
+{
+  "HRP": {
+    "white_reality_check": {
+      "best_strategy": "Alpha Forecast Sparse",
+      "best_mean": 0.00014673947871035486,
+      "p_value": 0.7
+    },
+    "spa": {
+      "best_strategy": "HRP Alpha Tilt",
+      "t_stat": 2.0794650365352343,
+      "p_value": 0.764
+    }
+  },
+  "Equal Weight": {
+    "white_reality_check": {
+      "best_strategy": "Alpha Forecast Sparse",
+      "best_mean": 9.127780790728757e-05,
+      "p_value": 0.896
+    },
+    "spa": {
+      "best_strategy": "Alpha Forecast Sparse",
+      "t_stat": 0.7077142945153393,
+      "p_value": 0.972
+    }
+  },
+  "Risk Parity": {
+    "white_reality_check": {
+      "best_strategy": "Alpha Forecast Sparse",
+      "best_mean": 0.00011958150451905222,
+      "p_value": 0.818
+    },
+    "spa": {
+      "best_strategy": "HRP Alpha Tilt",
+      "t_stat": 1.5276438726464616,
+      "p_value": 0.83
+    }
+  },
+  "Minimum Variance": {
+    "white_reality_check": {
+      "best_strategy": "Alpha Forecast Sparse",
+      "best_mean": 0.00019689621542601807,
+      "p_value": 0.524
+    },
+    "spa": {
+      "best_strategy": "HRP Alpha Tilt",
+      "t_stat": 1.412518332211074,
+      "p_value": 0.653
+    }
+  },
+  "Real NIFTY50 Index": {
+    "white_reality_check": {
+      "best_strategy": "Alpha Forecast Sparse",
+      "best_mean": 0.0003448768690835522,
+      "p_value": 0.218
+    },
+    "spa": {
+      "best_strategy": "Cap-Weighted Proxy",
+      "t_stat": 4.459033443915455,
+      "p_value": 0.522
+    }
+  }
+}

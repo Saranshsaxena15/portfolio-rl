@@ -1,0 +1,14 @@
+Strategy,Sharpe,CAGR,Ann. Vol,Max DD,Calmar,p vs TRI-proxy benchmark
+V2 Alpha Vol Target,0.9547,18.47%,11.67%,-18.66%,0.99,0.497
+HRP Alpha Tilt,0.9373,22.64%,16.27%,-32.51%,0.697,0.018**
+Residual Alpha Vol Target,0.9261,18.30%,11.90%,-18.73%,0.977,n/a
+Sparse Conv Vol Target,0.9253,18.21%,11.82%,-18.62%,0.978,n/a
+V2 Alpha Tilt,0.9123,21.61%,15.69%,-30.56%,0.707,n/a
+Residual Alpha Tilt,0.9072,21.62%,15.80%,-30.07%,0.719,n/a
+Sparse Conviction Tilt,0.9058,21.49%,15.69%,-30.41%,0.707,n/a
+V2 Sparse Tilt,0.878,20.91%,15.63%,-31.21%,0.67,n/a
+HRP,0.8473,20.26%,15.55%,-30.44%,0.666,0.093*
+Equal Weight,0.845,21.63%,17.27%,-35.00%,0.618,0.012**
+Risk Parity,0.8428,20.92%,16.45%,-33.79%,0.619,n/a
+Minimum Variance,0.8208,18.92%,14.48%,-27.52%,0.688,n/a
+Real NIFTY50 Index,0.4487,13.84%,18.09%,-38.44%,0.36,n/a

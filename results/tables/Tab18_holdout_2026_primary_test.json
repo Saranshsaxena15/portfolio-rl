@@ -1,0 +1,24 @@
+{
+  "Price Index (^NSEI)": {
+    "mean_daily_excess": 0.000498625766471645,
+    "annualized_excess": 0.12565369315085453,
+    "newey_west_t": 1.8774211639676035,
+    "newey_west_p_two_sided": 0.060460393058730716,
+    "bootstrap_p_one_sided": 0.0556,
+    "bootstrap_ci_low": -0.00010506650219825645,
+    "bootstrap_ci_high": 0.001001830344216053,
+    "n_days": 142,
+    "hypothesis_supported_directionally": true
+  },
+  "TRI Proxy (NIFTYBEES)": {
+    "mean_daily_excess": 0.00045066232076422595,
+    "annualized_excess": 0.11356690483258494,
+    "newey_west_t": 1.7592534774698854,
+    "newey_west_p_two_sided": 0.07853446467921243,
+    "bootstrap_p_one_sided": 0.0724,
+    "bootstrap_ci_low": -0.00015185800186793294,
+    "bootstrap_ci_high": 0.0009372932617222085,
+    "n_days": 144,
+    "hypothesis_supported_directionally": true
+  }
+}

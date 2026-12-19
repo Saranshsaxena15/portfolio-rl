@@ -1,0 +1,18 @@
+{
+  "real_sharpe": 0.9373264436001929,
+  "real_cagr": 0.22642800508408256,
+  "hrp_baseline_sharpe": 0.8473464830759557,
+  "hrp_baseline_cagr": 0.20261150113247384,
+  "placebo_n": 100,
+  "placebo_sharpe_mean": 0.8856182059709671,
+  "placebo_sharpe_std": 0.025610583423022363,
+  "placebo_sharpe_min": 0.828094568669999,
+  "placebo_sharpe_max": 0.944182927524546,
+  "placebo_sharpe_p5": 0.8438363992253365,
+  "placebo_sharpe_p95": 0.9259022308325271,
+  "placebo_cagr_mean": 0.20981906877669065,
+  "p_value_sharpe": 0.02,
+  "p_value_cagr": 0.0,
+  "real_percentile_vs_placebo": 98.0,
+  "verdict": "ALPHA IS INFORMATIVE (real signal in right tail, p<0.05)"
+}

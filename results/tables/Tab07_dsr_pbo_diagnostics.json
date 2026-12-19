@@ -1,0 +1,19 @@
+{
+  "deflated_sharpe_final_model": {
+    "sharpe": 0.9547241415070602,
+    "expected_max_sharpe": 0.874684939029731,
+    "deflated_sharpe_z": 0.18972850605502622,
+    "deflated_sharpe_p": 0.42476094095628847,
+    "skew": -0.742384777110933,
+    "kurtosis": 6.301440014731563,
+    "observations": 1487.0,
+    "n_trials": 30.0
+  },
+  "probability_of_backtest_overfitting": {
+    "pbo": 0.5,
+    "combinations": 70.0,
+    "median_logit_rank": -6.938893903907228e-18,
+    "mean_logit_rank": -0.2903244203950798,
+    "unique_selected": 13.0
+  }
+}
