@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio Strategy Simulator</title>
+    <link rel="stylesheet" href="./styles.css?v=simulator-20260520-4" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Leakage-free walk-forward proof tool</p>
+          <h1>Portfolio Strategy Simulator</h1>
+          <p class="lede">
+            Enter capital, choose a model, and see the exact net-of-cost
+            out-of-sample result versus NIFTY50 and strong baselines.
+          </p>
+        </div>
+        <div class="claim-card">
+          <span>Current best fair model</span>
+          <strong>HRP Alpha Tilt</strong>
+          <p>Best Sharpe in the frozen OOS experiment; not a future-return guarantee.</p>
+        </div>
+      </section>
+
+      <section class="simulator-grid">
+        <aside class="control-panel">
+          <div class="panel-head">
+            <h2>Simulation Inputs</h2>
+            <span>uses frozen OOS returns</span>
+          </div>
+
+          <label class="field">
+            <span>Initial Amount</span>
+            <div class="amount-row">
+              <select id="currency">
+                <option value="₹">₹</option>
+                <option value="$">$</option>
+              </select>
+              <input id="amountInput" type="number" min="1000" step="1000" value="100000" />
+            </div>
+          </label>
+
+          <label class="field">
+            <span>Choose Model</span>
+            <select id="strategySelect"></select>
+          </label>
+
+          <label class="field">
+            <span>Compare Against</span>
+            <select id="benchmarkSelect"></select>
+          </label>
+
+          <div class="date-grid">
+            <label class="field">
+              <span>Start Date</span>
+              <input id="startDate" type="date" />
+            </label>
+            <label class="field">
+              <span>End Date</span>
+              <input id="endDate" type="date" />
+            </label>
+          </div>
+
+          <div class="quick-buttons" aria-label="Quick model buttons">
+            <button data-model="HRP Alpha Tilt">Best Model</button>
+            <button data-model="Real NIFTY50 Index">NIFTY50</button>
+            <button data-model="Equal Weight">Equal Weight</button>
+            <button data-model="Validation-Gated Alpha Tilt">Gated</button>
+          </div>
+
+          <button id="runButton" class="primary-button">Run Simulation</button>
+
+          <div class="method-box">
+            <span>What this proves</span>
+            <p>
+              This proves historical out-of-sample performance under our fixed
+              walk-forward protocol. It does not prove future profits.
+            </p>
+          </div>
+        </aside>
+
+        <section class="output-panel">
+          <div class="result-header">
+            <div>
+              <p class="eyebrow">Simulation Result</p>
+              <h2 id="resultTitle">HRP Alpha Tilt vs Real NIFTY50</h2>
+            </div>
+            <div id="verdictBadge" class="verdict neutral">Ready</div>
+          </div>
+
+          <div class="kpi-grid" id="kpiGrid"></div>
+
+          <div class="chart-card">
+            <div class="chart-head">
+              <h3>Investment Growth</h3>
+              <span id="chartRange"></span>
+            </div>
+            <canvas id="wealthChart" height="280"></canvas>
+          </div>
+
+          <div class="comparison-grid">
+            <div class="mini-panel">
+              <h3>Chosen Model</h3>
+              <div id="strategyStats" class="stats-list"></div>
+            </div>
+            <div class="mini-panel">
+              <h3>Benchmark</h3>
+              <div id="benchmarkStats" class="stats-list"></div>
+            </div>
+            <div class="mini-panel evidence">
+              <h3>Evidence</h3>
+              <div id="evidenceBox"></div>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <section class="table-panel">
+        <div class="panel-head">
+          <h2>Year-by-Year Net Return</h2>
+          <span>computed from selected dates</span>
+        </div>
+        <div class="table-wrap">
+          <table id="annualTable"></table>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js?v=simulator-20260520-4"></script>
+  </body>
+</html>

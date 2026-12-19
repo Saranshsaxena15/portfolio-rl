@@ -1,0 +1,452 @@
+{
+  "allowed_claim": "The cross-sectional alpha forecast combined with HRP risk allocation is promising in this run, but superiority is not established after broad multiple-testing correction.",
+  "forbidden_claim": "Do not claim universal or proven superiority over all baselines.",
+  "top_sharpe": {
+    "V2 Alpha Tilt": {
+      "CAGR": 0.2160988923064342,
+      "Sharpe": 0.9122689444502702,
+      "Max Drawdown": -0.30564738848946027,
+      "Avg Turnover": 0.017755467436595167
+    },
+    "V2 Sparse Tilt": {
+      "CAGR": 0.2091145717538645,
+      "Sharpe": 0.8780338158316427,
+      "Max Drawdown": -0.3121008435217444,
+      "Avg Turnover": 0.01231885549036682
+    },
+    "V2 Alpha Vol Target": {
+      "CAGR": 0.18474587367724227,
+      "Sharpe": 0.9547241415070735,
+      "Max Drawdown": -0.18664825391894901,
+      "Avg Turnover": 0.02637501391886993
+    },
+    "Residual Alpha Tilt": {
+      "CAGR": 0.21617942399027612,
+      "Sharpe": 0.9072153553763234,
+      "Max Drawdown": -0.30071059495422847,
+      "Avg Turnover": 0.016357645169078866
+    },
+    "Sparse Conviction Tilt": {
+      "CAGR": 0.21491279396127005,
+      "Sharpe": 0.9058297742352291,
+      "Max Drawdown": -0.30411219102722087,
+      "Avg Turnover": 0.011810862423658548
+    },
+    "Residual Alpha Vol Target": {
+      "CAGR": 0.18295799707722993,
+      "Sharpe": 0.9261272062051209,
+      "Max Drawdown": -0.18728321555205185,
+      "Avg Turnover": 0.025180864156222425
+    },
+    "Sparse Conv Vol Target": {
+      "CAGR": 0.18214089344405027,
+      "Sharpe": 0.9253444311487141,
+      "Max Drawdown": -0.1861650693610959,
+      "Avg Turnover": 0.021302912452143295
+    },
+    "Validation-Gated Alpha Tilt": {
+      "CAGR": 0.21035195885086266,
+      "Sharpe": 0.8711729442899968,
+      "Max Drawdown": -0.3200219469312564,
+      "Avg Turnover": 0.023791657530382496
+    },
+    "HRP Alpha Tilt": {
+      "CAGR": 0.22642800508408256,
+      "Sharpe": 0.9373264436001929,
+      "Max Drawdown": -0.32507692172484215,
+      "Avg Turnover": 0.019846896424081942
+    },
+    "HRP": {
+      "CAGR": 0.20261150113247384,
+      "Sharpe": 0.8473464830759557,
+      "Max Drawdown": -0.3043931743840118,
+      "Avg Turnover": 0.038421126633139915
+    },
+    "Equal Weight": {
+      "CAGR": 0.21625230542973206,
+      "Sharpe": 0.8450460486876908,
+      "Max Drawdown": -0.3499792194640007,
+      "Avg Turnover": 0.011198088405384232
+    },
+    "Risk Parity": {
+      "CAGR": 0.20915035776123703,
+      "Sharpe": 0.8428342635766631,
+      "Max Drawdown": -0.33787766853230816,
+      "Avg Turnover": 0.011538755691268847
+    },
+    "Minimum Variance": {
+      "CAGR": 0.18921267177245338,
+      "Sharpe": 0.820760081659307,
+      "Max Drawdown": -0.2751983106567686,
+      "Avg Turnover": 0.02991395624984482
+    },
+    "Real NIFTY50 Index": {
+      "CAGR": 0.13837171380887114,
+      "Sharpe": 0.44870746114325044,
+      "Max Drawdown": -0.3843985245274212,
+      "Avg Turnover": 0.0
+    }
+  },
+  "critical_pairwise_tests": [
+    {
+      "Strategy": "Residual Alpha Tilt",
+      "Baseline": "HRP",
+      "Mean Daily Excess": 4.6095527684139147e-05,
+      "Newey-West t": 1.6055995235647031,
+      "Newey-West p approx": 0.10836193022765832,
+      "Bootstrap Mean Excess": 4.6095527684139147e-05,
+      "Bootstrap p one-sided": 0.072,
+      "Bootstrap CI Low": -1.5366597454591166e-05,
+      "Bootstrap CI High": 0.00010015864157491205,
+      "Observations": 1487.0
+    },
+    {
+      "Strategy": "Residual Alpha Tilt",
+      "Baseline": "Equal Weight",
+      "Mean Daily Excess": -1.0135687274328113e-05,
+      "Newey-West t": -0.16368717724294046,
+      "Newey-West p approx": 0.8699774124679311,
+      "Bootstrap Mean Excess": -1.0135687274328113e-05,
+      "Bootstrap p one-sided": 0.428,
+      "Bootstrap CI Low": -0.00014205457260231058,
+      "Bootstrap CI High": 0.00012005601509670854,
+      "Observations": 1487.0
+    },
+    {
+      "Strategy": "Residual Alpha Tilt",
+      "Baseline": "Risk Parity",
+      "Mean Daily Excess": 1.864377210281727e-05,
+      "Newey-West t": 0.4292905760958965,
+      "Newey-West p approx": 0.6677117741120899,
+      "Bootstrap Mean Excess": 1.864377210281727e-05,
+      "Bootstrap p one-sided": 0.372,
+      "Bootstrap CI Low": -7.378890472095884e-05,
+      "Bootstrap CI High": 0.00011703454759125435,
+      "Observations": 1487.0
+    },
+    {
+      "Strategy": "Residual Alpha Tilt",
+      "Baseline": "Minimum Variance",
+      "Mean Daily Excess": 9.715650706285815e-05,
+      "Newey-West t": 1.334196051744293,
+      "Newey-West p approx": 0.18213961316230154,
+      "Bootstrap Mean Excess": 9.715650706285815e-05,
+      "Bootstrap p one-sided": 0.101,
+      "Bootstrap CI Low": -4.640283827372878e-05,
+      "Bootstrap CI High": 0.00022934606101877536,
+      "Observations": 1487.0
+    },
+    {
+      "Strategy": "Residual Alpha Tilt",
+      "Baseline": "Real NIFTY50 Index",
+      "Mean Daily Excess": 0.00024394645240171983,
+      "Newey-West t": 2.3342843437859164,
+      "Newey-West p approx": 0.019580837979114727,
+      "Bootstrap Mean Excess": 0.00024394645240171983,
+      "Bootstrap p one-sided": 0.007,
+      "Bootstrap CI Low": 5.29777977416475e-05,
+      "Bootstrap CI High": 0.0004557197608205952,
+      "Observations": 1486.0
+    },
+    {
+      "Strategy": "Sparse Conviction Tilt",
+      "Baseline": "HRP",
+      "Mean Daily Excess": 4.1292506694434346e-05,
+      "Newey-West t": 1.7676524883426796,
+      "Newey-West p approx": 0.07711901739538615,
+      "Bootstrap Mean Excess": 4.1292506694434346e-05,
+      "Bootstrap p one-sided": 0.044,
+      "Bootstrap CI Low": -6.61364468834827e-06,
+      "Bootstrap CI High": 8.874732392073605e-05,
+      "Observations": 1487.0
+    },
+    {
+      "Strategy": "Sparse Conviction Tilt",
+      "Baseline": "Equal Weight",
+      "Mean Daily Excess": -1.49387082640329e-05,
+      "Newey-West t": -0.25574207092132245,
+      "Newey-West p approx": 0.7981500072308699,
+      "Bootstrap Mean Excess": -1.49387082640329e-05,
+      "Bootstrap p one-sided": 0.405,
+      "Bootstrap CI Low": -0.00013816040502245404,
+      "Bootstrap CI High": 0.00010684096676943523,
+      "Observations": 1487.0
+    },
+    {
+      "Strategy": "Sparse Conviction Tilt",
+      "Baseline": "Risk Parity",
+      "Mean Daily Excess": 1.3840751113112489e-05,
+      "Newey-West t": 0.35792911968807317,
+      "Newey-West p approx": 0.7203963580938693,
+      "Bootstrap Mean Excess": 1.3840751113112489e-05,
+      "Bootstrap p one-sided": 0.378,
+      "Bootstrap CI Low": -6.701946684020431e-05,
+      "Bootstrap CI High": 0.00010252596293853025,
+      "Observations": 1487.0
+    },
+    {
+      "Strategy": "Sparse Conviction Tilt",
+      "Baseline": "Minimum Variance",
+      "Mean Daily Excess": 9.235348607315341e-05,
+      "Newey-West t": 1.2832452448471818,
+      "Newey-West p approx": 0.19940616919830675,
+      "Bootstrap Mean Excess": 9.235348607315341e-05,
+      "Bootstrap p one-sided": 0.106,
+      "Bootstrap CI Low": -5.296359565660413e-05,
+      "Bootstrap CI High": 0.00023201216249732194,
+      "Observations": 1487.0
+    },
+    {
+      "Strategy": "Sparse Conviction Tilt",
+      "Baseline": "Real NIFTY50 Index",
+      "Mean Daily Excess": 0.00023939036042271527,
+      "Newey-West t": 2.329004857068626,
+      "Newey-West p approx": 0.019858808394304064,
+      "Bootstrap Mean Excess": 0.00023939036042271527,
+      "Bootstrap p one-sided": 0.004,
+      "Bootstrap CI Low": 5.3031639848313535e-05,
+      "Bootstrap CI High": 0.0004447474470724001,
+      "Observations": 1486.0
+    },
+    {
+      "Strategy": "Residual Alpha Vol Target",
+      "Baseline": "HRP",
+      "Mean Daily Excess": -8.557196402542637e-05,
+      "Newey-West t": -0.8230420850676793,
+      "Newey-West p approx": 0.4104840613457092,
+      "Bootstrap Mean Excess": -8.557196402542637e-05,
+      "Bootstrap p one-sided": 0.166,
+      "Bootstrap CI Low": -0.000273837459278924,
+      "Bootstrap CI High": 9.18645787537509e-05,
+      "Observations": 1487.0
+    },
+    {
+      "Strategy": "Residual Alpha Vol Target",
+      "Baseline": "Equal Weight",
+      "Mean Daily Excess": -0.0001418031789838937,
+      "Newey-West t": -1.1102564341870302,
+      "Newey-West p approx": 0.26688854053481437,
+      "Bootstrap Mean Excess": -0.0001418031789838937,
+      "Bootstrap p one-sided": 0.121,
+      "Bootstrap CI Low": -0.00038707045938271426,
+      "Bootstrap CI High": 0.0001156587364252238,
+      "Observations": 1487.0
+    },
+    {
+      "Strategy": "Residual Alpha Vol Target",
+      "Baseline": "Risk Parity",
+      "Mean Daily Excess": -0.00011302371960674829,
+      "Newey-West t": -0.9703625699446523,
+      "Newey-West p approx": 0.33186579899478874,
+      "Bootstrap Mean Excess": -0.00011302371960674829,
+      "Bootstrap p one-sided": 0.146,
+      "Bootstrap CI Low": -0.00032840899667214155,
+      "Bootstrap CI High": 0.00011276137869540746,
+      "Observations": 1487.0
+    },
+    {
+      "Strategy": "Residual Alpha Vol Target",
+      "Baseline": "Minimum Variance",
+      "Mean Daily Excess": -3.4510984646707356e-05,
+      "Newey-West t": -0.28448723395986764,
+      "Newey-West p approx": 0.776037015886827,
+      "Bootstrap Mean Excess": -3.4510984646707356e-05,
+      "Bootstrap p one-sided": 0.356,
+      "Bootstrap CI Low": -0.00027407630797721865,
+      "Bootstrap CI High": 0.0001533863630251862,
+      "Observations": 1487.0
+    },
+    {
+      "Strategy": "Residual Alpha Vol Target",
+      "Baseline": "Real NIFTY50 Index",
+      "Mean Daily Excess": 0.00011235485093681687,
+      "Newey-West t": 0.7377081496233343,
+      "Newey-West p approx": 0.46069181871224707,
+      "Bootstrap Mean Excess": 0.00011235485093681687,
+      "Bootstrap p one-sided": 0.236,
+      "Bootstrap CI Low": -0.00016870712141114203,
+      "Bootstrap CI High": 0.00041378296211245206,
+      "Observations": 1486.0
+    },
+    {
+      "Strategy": "Sparse Conv Vol Target",
+      "Baseline": "HRP",
+      "Mean Daily Excess": -8.866541662782335e-05,
+      "Newey-West t": -0.8620183927538853,
+      "Newey-West p approx": 0.38867739659942674,
+      "Bootstrap Mean Excess": -8.866541662782335e-05,
+      "Bootstrap p one-sided": 0.16,
+      "Bootstrap CI Low": -0.0002774482412635844,
+      "Bootstrap CI High": 8.673962106811723e-05,
+      "Observations": 1487.0
+    },
+    {
+      "Strategy": "Sparse Conv Vol Target",
+      "Baseline": "Equal Weight",
+      "Mean Daily Excess": -0.00014489663158629064,
+      "Newey-West t": -1.1457645171842967,
+      "Newey-West p approx": 0.25189260050917006,
+      "Bootstrap Mean Excess": -0.00014489663158629064,
+      "Bootstrap p one-sided": 0.114,
+      "Bootstrap CI Low": -0.00038755350512305374,
+      "Bootstrap CI High": 0.00011223909243902588,
+      "Observations": 1487.0
+    },
+    {
+      "Strategy": "Sparse Conv Vol Target",
+      "Baseline": "Risk Parity",
+      "Mean Daily Excess": -0.00011611717220914526,
+      "Newey-West t": -1.007847328757921,
+      "Newey-West p approx": 0.3135277607548436,
+      "Bootstrap Mean Excess": -0.00011611717220914526,
+      "Bootstrap p one-sided": 0.136,
+      "Bootstrap CI Low": -0.0003282647545500261,
+      "Bootstrap CI High": 0.00011327708610287629,
+      "Observations": 1487.0
+    },
+    {
+      "Strategy": "Sparse Conv Vol Target",
+      "Baseline": "Minimum Variance",
+      "Mean Daily Excess": -3.760443724910431e-05,
+      "Newey-West t": -0.31195285649302346,
+      "Newey-West p approx": 0.7550763517127543,
+      "Bootstrap Mean Excess": -3.760443724910431e-05,
+      "Bootstrap p one-sided": 0.365,
+      "Bootstrap CI Low": -0.0002698489622943819,
+      "Bootstrap CI High": 0.00014681921681165377,
+      "Observations": 1487.0
+    },
+    {
+      "Strategy": "Sparse Conv Vol Target",
+      "Baseline": "Real NIFTY50 Index",
+      "Mean Daily Excess": 0.0001095032541371141,
+      "Newey-West t": 0.7225604121457596,
+      "Newey-West p approx": 0.46994999726554204,
+      "Bootstrap Mean Excess": 0.0001095032541371141,
+      "Bootstrap p one-sided": 0.232,
+      "Bootstrap CI Low": -0.00015858084239986462,
+      "Bootstrap CI High": 0.0004156959868530123,
+      "Observations": 1486.0
+    },
+    {
+      "Strategy": "Validation-Gated Alpha Tilt",
+      "Baseline": "HRP",
+      "Mean Daily Excess": 2.7879972969848876e-05,
+      "Newey-West t": 1.0835546160642238,
+      "Newey-West p approx": 0.2785623225663022,
+      "Bootstrap Mean Excess": 2.7879972969848876e-05,
+      "Bootstrap p one-sided": 0.152,
+      "Bootstrap CI Low": -2.4972960658455244e-05,
+      "Bootstrap CI High": 7.822839569894911e-05,
+      "Observations": 1487.0
+    },
+    {
+      "Strategy": "Validation-Gated Alpha Tilt",
+      "Baseline": "Equal Weight",
+      "Mean Daily Excess": -2.835124198861838e-05,
+      "Newey-West t": -0.5932540715193456,
+      "Newey-West p approx": 0.5530111308053883,
+      "Bootstrap Mean Excess": -2.835124198861838e-05,
+      "Bootstrap p one-sided": 0.277,
+      "Bootstrap CI Low": -0.00012312804400749144,
+      "Bootstrap CI High": 7.178378660919769e-05,
+      "Observations": 1487.0
+    },
+    {
+      "Strategy": "Validation-Gated Alpha Tilt",
+      "Baseline": "Risk Parity",
+      "Mean Daily Excess": 4.2821738852699437e-07,
+      "Newey-West t": 0.014011652120541661,
+      "Newey-West p approx": 0.9888206849019815,
+      "Bootstrap Mean Excess": 4.2821738852699437e-07,
+      "Bootstrap p one-sided": 0.501,
+      "Bootstrap CI Low": -5.8319002341010776e-05,
+      "Bootstrap CI High": 6.59777583217644e-05,
+      "Observations": 1487.0
+    },
+    {
+      "Strategy": "Validation-Gated Alpha Tilt",
+      "Baseline": "Minimum Variance",
+      "Mean Daily Excess": 7.894095234856793e-05,
+      "Newey-West t": 0.9969156488730231,
+      "Newey-West p approx": 0.3188054551341837,
+      "Bootstrap Mean Excess": 7.894095234856793e-05,
+      "Bootstrap p one-sided": 0.191,
+      "Bootstrap CI Low": -8.56317583326104e-05,
+      "Bootstrap CI High": 0.00023111003531156276,
+      "Observations": 1487.0
+    },
+    {
+      "Strategy": "Validation-Gated Alpha Tilt",
+      "Baseline": "Real NIFTY50 Index",
+      "Mean Daily Excess": 0.0002259801519121656,
+      "Newey-West t": 2.222269228838786,
+      "Newey-West p approx": 0.026265116377747096,
+      "Bootstrap Mean Excess": 0.0002259801519121656,
+      "Bootstrap p one-sided": 0.006,
+      "Bootstrap CI Low": 5.3275519061603e-05,
+      "Bootstrap CI High": 0.0004223723706766982,
+      "Observations": 1486.0
+    },
+    {
+      "Strategy": "HRP Alpha Tilt",
+      "Baseline": "HRP",
+      "Mean Daily Excess": 8.250315538711727e-05,
+      "Newey-West t": 2.1063249932832533,
+      "Newey-West p approx": 0.03517613172810946,
+      "Bootstrap Mean Excess": 8.250315538711727e-05,
+      "Bootstrap p one-sided": 0.022,
+      "Bootstrap CI Low": 4.136251757742216e-06,
+      "Bootstrap CI High": 0.00016687553852365265,
+      "Observations": 1487.0
+    },
+    {
+      "Strategy": "HRP Alpha Tilt",
+      "Baseline": "Equal Weight",
+      "Mean Daily Excess": 2.6271940428649996e-05,
+      "Newey-West t": 0.5696907608005749,
+      "Newey-West p approx": 0.5688874576377779,
+      "Bootstrap Mean Excess": 2.6271940428649996e-05,
+      "Bootstrap p one-sided": 0.283,
+      "Bootstrap CI Low": -6.90595846305315e-05,
+      "Bootstrap CI High": 0.00012876473720969196,
+      "Observations": 1487.0
+    },
+    {
+      "Strategy": "HRP Alpha Tilt",
+      "Baseline": "Risk Parity",
+      "Mean Daily Excess": 5.50513998057954e-05,
+      "Newey-West t": 1.506856900769001,
+      "Newey-West p approx": 0.13184734082065863,
+      "Bootstrap Mean Excess": 5.50513998057954e-05,
+      "Bootstrap p one-sided": 0.086,
+      "Bootstrap CI Low": -2.3073996337913053e-05,
+      "Bootstrap CI High": 0.0001383980175158148,
+      "Observations": 1487.0
+    },
+    {
+      "Strategy": "HRP Alpha Tilt",
+      "Baseline": "Minimum Variance",
+      "Mean Daily Excess": 0.00013356413476583632,
+      "Newey-West t": 1.5169825490915574,
+      "Newey-West p approx": 0.12927109004010218,
+      "Bootstrap Mean Excess": 0.00013356413476583632,
+      "Bootstrap p one-sided": 0.067,
+      "Bootstrap CI Low": -4.735795276618992e-05,
+      "Bootstrap CI High": 0.00030226159633538516,
+      "Observations": 1487.0
+    },
+    {
+      "Strategy": "HRP Alpha Tilt",
+      "Baseline": "Real NIFTY50 Index",
+      "Mean Daily Excess": 0.0002805360195044118,
+      "Newey-West t": 2.6061582093878166,
+      "Newey-West p approx": 0.009156415732669423,
+      "Bootstrap Mean Excess": 0.0002805360195044118,
+      "Bootstrap p one-sided": 0.003,
+      "Bootstrap CI Low": 9.245618196425235e-05,
+      "Bootstrap CI High": 0.0004975450025654855,
+      "Observations": 1486.0
+    }
+  ]
+}
