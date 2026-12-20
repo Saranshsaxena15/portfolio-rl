@@ -485,7 +485,7 @@ tr:last-child td {
   .simulator-grid,
   .details-grid,
   .paper-panel {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .control-panel {
@@ -502,6 +502,13 @@ tr:last-child td {
 @media (max-width: 720px) {
   .app {
     padding: 14px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .simulator-grid > *,
+  .output-panel > *,
+  .control-panel > * {
+    min-width: 0;
   }
 
   .hero-copy,

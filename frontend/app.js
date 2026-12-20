@@ -1,8 +1,8 @@
 const dataPaths = {
-  returns: "/portfolio_rl/results/fair_oos/tables/walk_forward_net_returns.csv",
-  metrics: "/portfolio_rl/results/fair_oos/tables/publication_key_metrics.csv",
-  pairwise: "/portfolio_rl/results/fair_oos/tables/pairwise_superiority_tests.csv",
-  claims: "/portfolio_rl/results/fair_oos/tables/key_claims.json",
+  returns: "../portfolio_rl/results/fair_oos/tables/walk_forward_net_returns.csv",
+  metrics: "../portfolio_rl/results/fair_oos/tables/publication_key_metrics.csv",
+  pairwise: "../portfolio_rl/results/fair_oos/tables/pairwise_superiority_tests.csv",
+  claims: "../portfolio_rl/results/fair_oos/tables/key_claims.json",
 };
 
 const preferredStrategies = [

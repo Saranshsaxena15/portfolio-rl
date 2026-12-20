@@ -1,5 +1,7 @@
 # Does complexity pay in portfolio allocation?
 
+**[Try it live](https://saranshsaxena15.github.io/portfolio-rl/)**. Pick a strategy, an amount and dates, and see the saved backtest results.
+
 I tested whether machine learning can build a better portfolio of large Indian stocks, starting with a simple rule and adding more advanced models one at a time.
 
 **Short answer:** a simple signal on top of a risk-balanced portfolio beat the NIFTY 50 in the backtest. The more advanced models, including gradient boosting and reinforcement learning, added nothing I could measure. And I could not show that any of it beats putting equal money in every stock.
